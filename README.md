@@ -2,7 +2,7 @@
 
 # Jolt's brand
 
-The logo, the app icon and the colors of [Jolt](https://github.com/jolteditor/jolt).
+The logo, the app icons and the colors of [Jolt](https://github.com/jolteditor/jolt).
 
 ## Logo
 
@@ -65,6 +65,24 @@ The bolt on a black square, for Jolt itself and wherever a square picture is nee
 | `jolt-16.png` to `jolt-512.png` | Linux, and anywhere else that needs a fixed size |
 
 The small sizes are drawn for whole pixels, and at 16 px the bolt has five lines. Don't make them by shrinking a larger one.
+
+### Canary
+
+<img src="icon/jolt-canary.svg" alt="The icon of Jolt Canary" width="128">
+
+The icon of Jolt Canary, the app with the newest builds. It has a border of lines and a canary, and is only for that app.
+
+| File in `icon` | Use |
+|---|---|
+| `jolt-canary.svg` | The drawing |
+| `jolt-canary.icns` | macOS |
+| `jolt-canary.ico` | Windows |
+| `jolt-canary-16.png` to `jolt-canary-512.png` | Linux, and anywhere else that needs a fixed size |
+
+- **The bolt is the same** as in Jolt's icon, with the same size and place.
+- **The border's lines are as thick as the bolt's**, and as far from each other. Each side has one white line. At the bottom it
+  is a dot beside the bird's tail.
+- **In the small sizes the border is thinner**, as the bolt leaves less room, and at 40 px and below the bottom is all yellow.
 
 ## Pictures
 
