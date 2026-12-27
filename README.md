@@ -64,8 +64,8 @@ The bolt on a black square, for Jolt itself and wherever a square picture is nee
 | `jolt.ico` | Windows |
 | `jolt-16.png` to `jolt-512.png` | Linux, and anywhere else that needs a fixed size |
 
-The small sizes are drawn for whole pixels: at 16 px the bolt is wider, as its lines are only one pixel high, and at 20 px, which
-is only in `jolt.ico`, it has five lines. Don't make them by shrinking a larger one.
+The small sizes are drawn for whole pixels. At 16 px, and at 20 px, which is only in `jolt.ico`, the bolt is wider, as lines there
+are only one or two pixels high. Don't make them by shrinking a larger one.
 
 ### Canary
 
